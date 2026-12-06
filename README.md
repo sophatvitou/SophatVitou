@@ -1,7 +1,7 @@
 <!-- GitHub Profile README -->
 <!-- Place this file at: sophatvitou/sophatvitou/README.md -->
 
-## Hey, I'm Sophat Vitou 👋
+## Hey, I'm Sophat Vitou 
 
 <!-- Typing animation -->
 <p>
